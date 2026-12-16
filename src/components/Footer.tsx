@@ -177,6 +177,7 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage }) => {
           <p>© {new Date().getFullYear()} Ash Jewellery. All rights reserved.</p>
           
           <div className="flex items-center gap-4">
+            <a href="/privacy-policy.html" className="hover:text-[#D4A017] hover:underline underline-offset-2">Privacy Policy</a>
             <p className="flex items-center gap-1">
               Handcrafted with <Heart className="w-3.5 h-3.5 text-[#9B1C2F] fill-current" /> for artificial jewellery lovers
             </p>
