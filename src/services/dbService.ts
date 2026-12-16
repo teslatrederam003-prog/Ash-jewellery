@@ -553,7 +553,6 @@ export async function updateInquiryStatus(inquiryId: string, status: InquiryStat
 
 export const ADMIN_EMAILS: string[] = [
   'ashjewellery09@gmail.com',
-  'ashjwellery09@gmail.com',
 ];
 
 /**
